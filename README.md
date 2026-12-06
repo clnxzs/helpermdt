@@ -5,7 +5,7 @@
 
 <!-- Badge-uri -->
 <p>
-  <img src="https://img.shields.io/badge/Server-B--Zone%20RPG-1d4ed8?style=for-the-badge&logo=gamepad&logoColor=white" alt="B-Zone RPG" />
+  <img src="https://img.shields.io/badge/Server-B--Zone%20RPG-1d4ed8?style=for-the-badge&logo=gamepad&logoColor=white" alt="B-Zone RP" />
   <img src="https://img.shields.io/badge/Fac%C8%9Biune-Police%20Department-0f172a?style=for-the-badge&logo=shield&logoColor=38bdf8" alt="Police Department" />
   <img src="https://img.shields.io/badge/Destinat-Cade%C8%9Bi%20%26%20Membri%20PD-16a34a?style=for-the-badge&logo=checkmarx&logoColor=white" alt="Destinat" />
 </p>
